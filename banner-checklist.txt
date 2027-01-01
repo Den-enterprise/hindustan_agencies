@@ -1,8 +1,8 @@
 BANNER CHECKLIST
-DONE = your photo is already built into index.html. TODO = still showing a stock photo.
+DONE = a section banner image is available. TODO = still showing a stock photo.
 To add or change a banner, send the photo(s) in chat with the section name.
 
-Banners done: 40   Banners to do: 56
+Banners done: 41   Banners to do: 55
 
 == Finolex Pipes ==
   [DONE] Conduit Pipes
@@ -76,7 +76,7 @@ Banners done: 40   Banners to do: 56
   [DONE] Submersible Flat Cable
 
 == Panasonic Lighting ==
-  [TODO] Battens
+  [DONE] Battens
   [TODO] LED Night Lamp Light
   [TODO] LED Bulbs Range
   [TODO] Emergency Bulb
